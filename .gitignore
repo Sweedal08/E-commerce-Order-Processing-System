@@ -1,0 +1,8 @@
+out/
+files.txt
+build-errors.txt
+dashboard/node_modules/
+dashboard/dist/
+.vscode/
+.idea/
+*.iml
